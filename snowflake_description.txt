@@ -1,0 +1,5 @@
+Generative Poster Project - Snowflake Pattern
+Inspired by icy pastel tones and geometric symmetry.
+This file contains the generative data for each snowflake arm and layer.
+Each row in the CSV corresponds to a single coordinate point.
+Created with matplotlib and numpy.
